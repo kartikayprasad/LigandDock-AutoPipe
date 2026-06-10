@@ -1,0 +1,4 @@
+# LigandDock-AutoPipe uses only Python standard-library modules.
+# External command-line tools required:
+# - Open Babel: obabel
+# - AutoDock Vina: vina

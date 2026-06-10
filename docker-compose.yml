@@ -1,0 +1,21 @@
+services:
+  liganddock-autopipe:
+    build: .
+    image: liganddock-autopipe:latest
+    container_name: liganddock-autopipe
+    volumes:
+      - ./data:/data
+      - ./docking_results:/results
+    command:
+      - --ligand-list
+      - /data/ligands.txt
+      - --input-format
+      - sdf
+      - --output-format
+      - pdbqt
+      - --receptor
+      - /data/protein.pdbqt
+      - --config
+      - /data/config.txt
+      - --outdir
+      - /results

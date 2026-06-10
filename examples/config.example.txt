@@ -1,0 +1,14 @@
+# Example AutoDock Vina configuration file
+# IMPORTANT: Replace these values with your actual binding-pocket coordinates.
+
+center_x = 10.5
+center_y = 24.2
+center_z = -3.8
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+exhaustiveness = 8
+num_modes = 10
+energy_range = 3
