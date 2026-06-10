@@ -4,24 +4,10 @@
 
 Prepared and maintained by **Dr. Kartikay Prasad**.
 
+Email: kartikayprasad@gmail.com
+
 GitHub: <https://github.com/kartikayprasad>
 
-## Scientific repo name suggestion
-
-Recommended repository name:
-
-```text
-LigandDock-AutoPipe
-```
-
-Alternative names:
-
-```text
-VinaLigPrep-AutoDock
-DockFlow-Vina
-AutoDockBatch-Pro
-LigandPrepVinaFlow
-```
 
 ## What this pipeline does
 
@@ -277,67 +263,3 @@ docker compose up --build
 More details are available in [`docs/DOCKER_USAGE.md`](docs/DOCKER_USAGE.md).
 
 ---
-
-## How to push this project to GitHub
-
-### 1. Open terminal inside the project folder
-
-```bash
-cd LigandDock-AutoPipe
-```
-
-### 2. Initialize Git
-
-```bash
-git init
-```
-
-### 3. Add all files
-
-```bash
-git add .
-```
-
-### 4. Commit files
-
-```bash
-git commit -m "Initial release of LigandDock-AutoPipe"
-```
-
-### 5. Rename branch to main
-
-```bash
-git branch -M main
-```
-
-### 6. Create a new GitHub repository
-
-Recommended repository name:
-
-```text
-LigandDock-AutoPipe
-```
-
-Do not initialize the GitHub repo with README, `.gitignore`, or license if you are pushing this local project, because these files are already included.
-
-### 7. Add GitHub remote
-
-Replace `USERNAME` with your GitHub username:
-
-```bash
-git remote add origin https://github.com/USERNAME/LigandDock-AutoPipe.git
-```
-
-For your account, it would look like:
-
-```bash
-git remote add origin https://github.com/kartikayprasad/LigandDock-AutoPipe.git
-```
-
-### 8. Push to GitHub
-
-```bash
-git push -u origin main
-```
-
-If GitHub asks for a password, use a GitHub Personal Access Token, not your GitHub account password. If your repository contains GitHub Actions workflow files, the token must include `workflow` scope. This project currently does not require a workflow file.
